@@ -24,3 +24,7 @@
 "IEEE SPL":
   url: https://signalprocessingsociety.org/publications-resources/ieee-signal-processing-letters
   color: "#8491B4" # NPG slate blue
+
+"AAAI":
+  url: https://aaai.org/conference/aaai/
+  color: "#B09C85" # NPG taupe

@@ -18,6 +18,7 @@ Personal academic website of Bihe Zhao, built with [al-folio](https://github.com
 | Social icons under the photo | `_data/socials.yml` — order in the file = order on the page. |
 | Publications | `_bibliography/papers.bib`. Order in the file = order on the page (within a year: first-author papers first, then most recent first). `selected = {true}` shows a paper on the home page. |
 | Paper links / buttons | bib fields: `arxiv` (ID) → "arXiv" button; otherwise `html`, `pdf`, or `doi` → "Paper" button; `code` → "Code"; `bibtex_show = {true}` → "Bib". Order is fixed: Abs, arXiv/Paper, Code, Bib. |
+| DreamPrint | Share `/papers/dreamprint/`. The page redirects to the local PDF until you add `arxiv = {ID},` to `zhao2027dreamprint` in `_bibliography/papers.bib`. After deployment, both the publication button and the shared URL go to the arXiv abstract. Keep the existing `html` and `pdf` fields. |
 | Paper thumbnails | put a PNG/JPG in `assets/img/publication_preview/`, add `preview = {file.png}` to the bib entry. Any aspect ratio works: images are letterboxed into a 2:1 white frame. |
 | Venue badges (name, color, link) | `_data/venues.yml`. Colors are the Nature (NPG) palette; keep new venues in the same family. |
 | News | one Markdown file per item in `_news/`, named `YYYY-MM-DD-slug.md`. Only month and year are shown. Paper titles go in quotes and italics: `"*Title*" was accepted at **VENUE 2027**.` |
