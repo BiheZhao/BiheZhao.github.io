@@ -13,11 +13,13 @@ layout: default
     margin-top: 0.8rem; /* align photo top with the cap height of the name */
   }
   .post-title .name-native {
-    font-size: 0.55em;
-    font-weight: 300;
-    color: var(--global-text-color-light);
-    margin-left: 0.25rem;
-    vertical-align: baseline;
+    display: inline-block;
+    font-size: 0.9em;
+    line-height: 1;
+    color: inherit;
+    border-left: 1px solid currentColor;
+    margin-left: 0.15em;
+    padding-left: 0.4em;
   }
   .profile .profile-links {
     margin-top: 0.6rem;
@@ -53,8 +55,7 @@ layout: default
     }
     .post > article { order: 3; }
     .profile .profile-links { font-size: 1.35rem; }
-  }
-  @media (max-width: 575.98px) {
+    .post-header .post-title { font-size: min(2.5rem, 10.5vw); }
   }
   /* Paper thumbnails: uniform 2:1 frame; non-2:1 figures are letterboxed on white, centered */
   .publications .abbr img.preview {
@@ -135,7 +136,7 @@ layout: default
         {{ site.title }}
       {% endif %}
       {% if site.name_native %}
-        <span class="name-native">({{ site.name_native }})</span>
+        <span class="name-native" lang="zh-Hans">{{ site.name_native }}</span>
       {% endif %}
     </h1>
     <p class="desc">{{ page.subtitle }}</p>
